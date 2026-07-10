@@ -1,0 +1,11 @@
+{
+  "name": "horse-compression-v2",
+  "description": "Novo Middleware Oficial de Compressão de Alta Performance para o Horse (Gzip, Deflate e Brotli)",
+  "version": "2.0.0",
+  "homepage": "https://github.com/regyssilveira/horse-compression-v2",
+  "mainsrc": "/src",
+  "projects": [],
+  "dependencies": {
+    "github.com/hashload/horse": "^v3.1.0"
+  }
+}
