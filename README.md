@@ -72,6 +72,6 @@ O middleware analisa a requisição e a resposta do servidor para determinar se 
 
 ---
 
-## ⚠️ Licença
+## 📄 Licença
 
-`horse-compression-v2` é um software de código aberto licenciado sob a [MIT License](LICENSE).
+Este projeto está licenciado sob a [Apache License 2.0](LICENSE).
