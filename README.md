@@ -30,7 +30,7 @@ uses
 
 begin
   // O middleware interceptará as respostas e aplicará a compressão
-  THorse.Use(HorseCompression);
+  THorse.Use(Compression);
 
   THorse.Get('/ping',
     procedure(Req: THorseRequest; Res: THorseResponse; Next: TProc)
